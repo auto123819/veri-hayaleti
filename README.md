@@ -1,4 +1,4 @@
-**Canlı Demo (AWS Amplify):** [https://veri-hayaleti-deploy.amplify.app](https://veri-hayaleti-deploy.amplify.app)
+[**Canlı Demo (AWS Amplify):** [https://veri-hayaleti-deploy.amplify.app](https://veri-hayaleti-deploy.amplify.app)
 
 # 👻 Veri Hayaleti
 
@@ -70,3 +70,4 @@ Kurulum yok, sunucu yok, internet bile gerekmez:
 * Türkçe karakter duyarsız canlı kullanıcı arama, filtreleme ve dinamik veri şablonlama motoru
 * Aydınlık / Karanlık tema desteği ve yazdırma (`PDF`) uyumlu rapor görünümü
 * Tamamen tarayıcı içi (offline) statik Terraform `.tf` kural motoru
+](https://share.gemini.google/y7ohsh3LbCMA)
