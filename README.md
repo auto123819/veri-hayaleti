@@ -1,5 +1,4 @@
-**Canlı Demo (AWS Amplify):** [https://veri-hayaleti-deploy.amplify.app](https://www.google.com/search?q=https%3A%2F%2Fveri-hayaleti-deploy.amplify.app)
-
+**Canlı Demo (AWS Amplify):** [https://veri-hayaleti-deploy.amplify.app](https://veri-hayaleti-deploy.amplify.app)
 # 👻 Veri Hayaleti
 
 > **"Hesabı Sil" butonuna bastınız. Peki kullanıcının verisi gerçekten silindi mi?**
